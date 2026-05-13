@@ -1341,12 +1341,21 @@ function updateShippingInfo() {
   const totalEl  = document.getElementById('cartTotal');
   if (totalEl) totalEl.textContent = formatPrice(total);
 }
-
-// Sobrescribir updateCartUI para incluir envío
-const _originalUpdateCartUI = updateCartUI;
+// Actualizar carrito + envío
 function updateCartUI() {
-  _originalUpdateCartUI();
-  updateShippingInfo();
+
+    // --- AQUÍ DEJA TODO EL CÓDIGO ORIGINAL QUE YA TENÍAS ---
+    // productos carrito
+    // total
+    // render
+    // contador
+    // etc...
+
+
+    // Actualizar información de envío
+    updateShippingInfo();
+}
+
 }
 
 /* ==========================================
